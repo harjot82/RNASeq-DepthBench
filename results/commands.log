@@ -1,0 +1,1721 @@
+Settings:
+  Output files: "/tmp/RNASeqDepth_yn7kvwaj/ecoli.*.bt2"
+  Line rate: 6 (line is 64 bytes)
+  Lines per side: 1 (side is 64 bytes)
+  Offset rate: 4 (one in 16)
+  FTable chars: 10
+  Strings: unpacked
+  Max bucket size: default
+  Max bucket size, sqrt multiplier: default
+  Max bucket size, len divisor: 4
+  Difference-cover sample period: 1024
+  Endianness: little
+  Actual local endianness: little
+  Sanity checking: disabled
+  Assertions: disabled
+  Random seed: 0
+  Sizeofs: void*:8, int:4, long:8, size_t:8
+Input files DNA, FASTA:
+  depthbench_data/Ecoli_k12.fasta
+Building a SMALL index
+Reading reference sizes
+  Time reading reference sizes: 00:00:00
+Calculating joined length
+Writing header
+Reserving space for joined string
+Joining reference sequences
+  Time to join reference sequences: 00:00:00
+bmax according to bmaxDivN setting: 1139665
+Using parameters --bmax 854749 --dcv 1024
+  Doing ahead-of-time memory usage test
+  Passed!  Constructing with these parameters: --bmax 854749 --dcv 1024
+Constructing suffix-array element generator
+Building DifferenceCoverSample
+  Building sPrime
+  Building sPrimeOrder
+  V-Sorting samples
+  V-Sorting samples time: 00:00:00
+  Allocating rank array
+  Ranking v-sort output
+  Ranking v-sort output time: 00:00:00
+  Invoking Larsson-Sadakane on ranks
+  Invoking Larsson-Sadakane on ranks time: 00:00:00
+  Sanity-checking and returning
+Building samples
+Reserving space for 12 sample suffixes
+Generating random suffixes
+QSorting 12 sample offsets, eliminating duplicates
+QSorting sample offsets, eliminating duplicates time: 00:00:00
+Multikey QSorting 12 samples
+  (Using difference cover)
+  Multikey QSorting samples time: 00:00:00
+Calculating bucket sizes
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Split 2, merged 7; iterating...
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Split 1, merged 0; iterating...
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Avg bucket size: 651236 (target: 854748)
+Converting suffix-array elements to index image
+Allocating ftab, absorbFtab
+Entering Ebwt loop
+Getting block 1 of 7
+  Reserving size (854749) for bucket 1
+  Calculating Z arrays for bucket 1
+  Entering block accumulator loop for bucket 1:
+  bucket 1: 10%
+  bucket 1: 20%
+  bucket 1: 30%
+  bucket 1: 40%
+  bucket 1: 50%
+  bucket 1: 60%
+  bucket 1: 70%
+  bucket 1: 80%
+  bucket 1: 90%
+  bucket 1: 100%
+  Sorting block of length 572246 for bucket 1
+  (Using difference cover)
+  Sorting block time: 00:00:00
+Returning block of 572247 for bucket 1
+Getting block 2 of 7
+  Reserving size (854749) for bucket 2
+  Calculating Z arrays for bucket 2
+  Entering block accumulator loop for bucket 2:
+  bucket 2: 10%
+  bucket 2: 20%
+  bucket 2: 30%
+  bucket 2: 40%
+  bucket 2: 50%
+  bucket 2: 60%
+  bucket 2: 70%
+  bucket 2: 80%
+  bucket 2: 90%
+  bucket 2: 100%
+  Sorting block of length 303810 for bucket 2
+  (Using difference cover)
+  Sorting block time: 00:00:01
+Returning block of 303811 for bucket 2
+Getting block 3 of 7
+  Reserving size (854749) for bucket 3
+  Calculating Z arrays for bucket 3
+  Entering block accumulator loop for bucket 3:
+  bucket 3: 10%
+  bucket 3: 20%
+  bucket 3: 30%
+  bucket 3: 40%
+  bucket 3: 50%
+  bucket 3: 60%
+  bucket 3: 70%
+  bucket 3: 80%
+  bucket 3: 90%
+  bucket 3: 100%
+  Sorting block of length 729617 for bucket 3
+  (Using difference cover)
+  Sorting block time: 00:00:00
+Returning block of 729618 for bucket 3
+Getting block 4 of 7
+  Reserving size (854749) for bucket 4
+  Calculating Z arrays for bucket 4
+  Entering block accumulator loop for bucket 4:
+  bucket 4: 10%
+  bucket 4: 20%
+  bucket 4: 30%
+  bucket 4: 40%
+  bucket 4: 50%
+  bucket 4: 60%
+  bucket 4: 70%
+  bucket 4: 80%
+  bucket 4: 90%
+  bucket 4: 100%
+  Sorting block of length 833489 for bucket 4
+  (Using difference cover)
+  Sorting block time: 00:00:00
+Returning block of 833490 for bucket 4
+Getting block 5 of 7
+  Reserving size (854749) for bucket 5
+  Calculating Z arrays for bucket 5
+  Entering block accumulator loop for bucket 5:
+  bucket 5: 10%
+  bucket 5: 20%
+  bucket 5: 30%
+  bucket 5: 40%
+  bucket 5: 50%
+  bucket 5: 60%
+  bucket 5: 70%
+  bucket 5: 80%
+  bucket 5: 90%
+  bucket 5: 100%
+  Sorting block of length 808534 for bucket 5
+  (Using difference cover)
+  Sorting block time: 00:00:00
+Returning block of 808535 for bucket 5
+Getting block 6 of 7
+  Reserving size (854749) for bucket 6
+  Calculating Z arrays for bucket 6
+  Entering block accumulator loop for bucket 6:
+  bucket 6: 10%
+  bucket 6: 20%
+  bucket 6: 30%
+  bucket 6: 40%
+  bucket 6: 50%
+  bucket 6: 60%
+  bucket 6: 70%
+  bucket 6: 80%
+  bucket 6: 90%
+  bucket 6: 100%
+  Sorting block of length 720603 for bucket 6
+  (Using difference cover)
+  Sorting block time: 00:00:00
+Returning block of 720604 for bucket 6
+Getting block 7 of 7
+  Reserving size (854749) for bucket 7
+  Calculating Z arrays for bucket 7
+  Entering block accumulator loop for bucket 7:
+  bucket 7: 10%
+  bucket 7: 20%
+  bucket 7: 30%
+  bucket 7: 40%
+  bucket 7: 50%
+  bucket 7: 60%
+  bucket 7: 70%
+  bucket 7: 80%
+  bucket 7: 90%
+  bucket 7: 100%
+  Sorting block of length 590355 for bucket 7
+  (Using difference cover)
+  Sorting block time: 00:00:00
+Returning block of 590356 for bucket 7
+Exited Ebwt loop
+fchr[A]: 0
+fchr[C]: 1121266
+fchr[G]: 2281212
+fchr[T]: 3437281
+fchr[$]: 4558660
+Exiting Ebwt::buildToDisk()
+Returning from initFromVector
+Wrote 5714157 bytes to primary EBWT file: /tmp/RNASeqDepth_yn7kvwaj/ecoli.1.bt2.tmp
+Wrote 1139672 bytes to secondary EBWT file: /tmp/RNASeqDepth_yn7kvwaj/ecoli.2.bt2.tmp
+Re-opening _in1 and _in2 as input streams
+Returning from Ebwt constructor
+Headers:
+    len: 4558660
+    bwtLen: 4558661
+    sz: 1139665
+    bwtSz: 1139666
+    lineRate: 6
+    offRate: 4
+    offMask: 0xfffffff0
+    ftabChars: 10
+    eftabLen: 20
+    eftabSz: 80
+    ftabLen: 1048577
+    ftabSz: 4194308
+    offsLen: 284917
+    offsSz: 1139668
+    lineSz: 64
+    sideSz: 64
+    sideBwtSz: 48
+    sideBwtLen: 192
+    numSides: 23744
+    numLines: 23744
+    ebwtTotLen: 1519616
+    ebwtTotSz: 1519616
+    color: 0
+    reverse: 0
+Total time for call to driver() for forward index: 00:00:04
+Reading reference sizes
+  Time reading reference sizes: 00:00:00
+Calculating joined length
+Writing header
+Reserving space for joined string
+Joining reference sequences
+  Time to join reference sequences: 00:00:00
+  Time to reverse reference sequence: 00:00:00
+bmax according to bmaxDivN setting: 1139665
+Using parameters --bmax 854749 --dcv 1024
+  Doing ahead-of-time memory usage test
+  Passed!  Constructing with these parameters: --bmax 854749 --dcv 1024
+Constructing suffix-array element generator
+Building DifferenceCoverSample
+  Building sPrime
+  Building sPrimeOrder
+  V-Sorting samples
+  V-Sorting samples time: 00:00:00
+  Allocating rank array
+  Ranking v-sort output
+  Ranking v-sort output time: 00:00:00
+  Invoking Larsson-Sadakane on ranks
+  Invoking Larsson-Sadakane on ranks time: 00:00:00
+  Sanity-checking and returning
+Building samples
+Reserving space for 12 sample suffixes
+Generating random suffixes
+QSorting 12 sample offsets, eliminating duplicates
+QSorting sample offsets, eliminating duplicates time: 00:00:00
+Multikey QSorting 12 samples
+  (Using difference cover)
+  Multikey QSorting samples time: 00:00:00
+Calculating bucket sizes
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Split 1, merged 6; iterating...
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Avg bucket size: 569832 (target: 854748)
+Converting suffix-array elements to index image
+Allocating ftab, absorbFtab
+Entering Ebwt loop
+Getting block 1 of 8
+  Reserving size (854749) for bucket 1
+  Calculating Z arrays for bucket 1
+  Entering block accumulator loop for bucket 1:
+  bucket 1: 10%
+  bucket 1: 20%
+  bucket 1: 30%
+  bucket 1: 40%
+  bucket 1: 50%
+  bucket 1: 60%
+  bucket 1: 70%
+  bucket 1: 80%
+  bucket 1: 90%
+  bucket 1: 100%
+  Sorting block of length 427139 for bucket 1
+  (Using difference cover)
+  Sorting block time: 00:00:00
+Returning block of 427140 for bucket 1
+Getting block 2 of 8
+  Reserving size (854749) for bucket 2
+  Calculating Z arrays for bucket 2
+  Entering block accumulator loop for bucket 2:
+  bucket 2: 10%
+  bucket 2: 20%
+  bucket 2: 30%
+  bucket 2: 40%
+  bucket 2: 50%
+  bucket 2: 60%
+  bucket 2: 70%
+  bucket 2: 80%
+  bucket 2: 90%
+  bucket 2: 100%
+  Sorting block of length 834618 for bucket 2
+  (Using difference cover)
+  Sorting block time: 00:00:01
+Returning block of 834619 for bucket 2
+Getting block 3 of 8
+  Reserving size (854749) for bucket 3
+  Calculating Z arrays for bucket 3
+  Entering block accumulator loop for bucket 3:
+  bucket 3: 10%
+  bucket 3: 20%
+  bucket 3: 30%
+  bucket 3: 40%
+  bucket 3: 50%
+  bucket 3: 60%
+  bucket 3: 70%
+  bucket 3: 80%
+  bucket 3: 90%
+  bucket 3: 100%
+  Sorting block of length 674078 for bucket 3
+  (Using difference cover)
+  Sorting block time: 00:00:00
+Returning block of 674079 for bucket 3
+Getting block 4 of 8
+  Reserving size (854749) for bucket 4
+  Calculating Z arrays for bucket 4
+  Entering block accumulator loop for bucket 4:
+  bucket 4: 10%
+  bucket 4: 20%
+  bucket 4: 30%
+  bucket 4: 40%
+  bucket 4: 50%
+  bucket 4: 60%
+  bucket 4: 70%
+  bucket 4: 80%
+  bucket 4: 90%
+  bucket 4: 100%
+  Sorting block of length 382995 for bucket 4
+  (Using difference cover)
+  Sorting block time: 00:00:00
+Returning block of 382996 for bucket 4
+Getting block 5 of 8
+  Reserving size (854749) for bucket 5
+  Calculating Z arrays for bucket 5
+  Entering block accumulator loop for bucket 5:
+  bucket 5: 10%
+  bucket 5: 20%
+  bucket 5: 30%
+  bucket 5: 40%
+  bucket 5: 50%
+  bucket 5: 60%
+  bucket 5: 70%
+  bucket 5: 80%
+  bucket 5: 90%
+  bucket 5: 100%
+  Sorting block of length 767491 for bucket 5
+  (Using difference cover)
+  Sorting block time: 00:00:00
+Returning block of 767492 for bucket 5
+Getting block 6 of 8
+  Reserving size (854749) for bucket 6
+  Calculating Z arrays for bucket 6
+  Entering block accumulator loop for bucket 6:
+  bucket 6: 10%
+  bucket 6: 20%
+  bucket 6: 30%
+  bucket 6: 40%
+  bucket 6: 50%
+  bucket 6: 60%
+  bucket 6: 70%
+  bucket 6: 80%
+  bucket 6: 90%
+  bucket 6: 100%
+  Sorting block of length 535186 for bucket 6
+  (Using difference cover)
+  Sorting block time: 00:00:00
+Returning block of 535187 for bucket 6
+Getting block 7 of 8
+  Reserving size (854749) for bucket 7
+  Calculating Z arrays for bucket 7
+  Entering block accumulator loop for bucket 7:
+  bucket 7: 10%
+  bucket 7: 20%
+  bucket 7: 30%
+  bucket 7: 40%
+  bucket 7: 50%
+  bucket 7: 60%
+  bucket 7: 70%
+  bucket 7: 80%
+  bucket 7: 90%
+  bucket 7: 100%
+  Sorting block of length 585985 for bucket 7
+  (Using difference cover)
+  Sorting block time: 00:00:00
+Returning block of 585986 for bucket 7
+Getting block 8 of 8
+  Reserving size (854749) for bucket 8
+  Calculating Z arrays for bucket 8
+  Entering block accumulator loop for bucket 8:
+  bucket 8: 10%
+  bucket 8: 20%
+  bucket 8: 30%
+  bucket 8: 40%
+  bucket 8: 50%
+  bucket 8: 60%
+  bucket 8: 70%
+  bucket 8: 80%
+  bucket 8: 90%
+  bucket 8: 100%
+  Sorting block of length 351161 for bucket 8
+  (Using difference cover)
+  Sorting block time: 00:00:00
+Returning block of 351162 for bucket 8
+Exited Ebwt loop
+fchr[A]: 0
+fchr[C]: 1121266
+fchr[G]: 2281212
+fchr[T]: 3437281
+fchr[$]: 4558660
+Exiting Ebwt::buildToDisk()
+Returning from initFromVector
+Wrote 5714157 bytes to primary EBWT file: /tmp/RNASeqDepth_yn7kvwaj/ecoli.rev.1.bt2.tmp
+Wrote 1139672 bytes to secondary EBWT file: /tmp/RNASeqDepth_yn7kvwaj/ecoli.rev.2.bt2.tmp
+Re-opening _in1 and _in2 as input streams
+Returning from Ebwt constructor
+Headers:
+    len: 4558660
+    bwtLen: 4558661
+    sz: 1139665
+    bwtSz: 1139666
+    lineRate: 6
+    offRate: 4
+    offMask: 0xfffffff0
+    ftabChars: 10
+    eftabLen: 20
+    eftabSz: 80
+    ftabLen: 1048577
+    ftabSz: 4194308
+    offsLen: 284917
+    offsSz: 1139668
+    lineSz: 64
+    sideSz: 64
+    sideBwtSz: 48
+    sideBwtLen: 192
+    numSides: 23744
+    numLines: 23744
+    ebwtTotLen: 1519616
+    ebwtTotSz: 1519616
+    color: 0
+    reverse: 1
+Total time for backward call to driver() for mirror index: 00:00:02
+Renaming /tmp/RNASeqDepth_yn7kvwaj/ecoli.3.bt2.tmp to /tmp/RNASeqDepth_yn7kvwaj/ecoli.3.bt2
+Renaming /tmp/RNASeqDepth_yn7kvwaj/ecoli.4.bt2.tmp to /tmp/RNASeqDepth_yn7kvwaj/ecoli.4.bt2
+Renaming /tmp/RNASeqDepth_yn7kvwaj/ecoli.1.bt2.tmp to /tmp/RNASeqDepth_yn7kvwaj/ecoli.1.bt2
+Renaming /tmp/RNASeqDepth_yn7kvwaj/ecoli.2.bt2.tmp to /tmp/RNASeqDepth_yn7kvwaj/ecoli.2.bt2
+Renaming /tmp/RNASeqDepth_yn7kvwaj/ecoli.rev.1.bt2.tmp to /tmp/RNASeqDepth_yn7kvwaj/ecoli.rev.1.bt2
+Renaming /tmp/RNASeqDepth_yn7kvwaj/ecoli.rev.2.bt2.tmp to /tmp/RNASeqDepth_yn7kvwaj/ecoli.rev.2.bt2
+
+$ bowtie2-build depthbench_data/Ecoli_k12.fasta /tmp/RNASeqDepth_yn7kvwaj/ecoli
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Read1 before filtering:
+total reads: 298438
+total bases: 29843800
+Q20 bases: 28940581(96.9735%)
+Q30 bases: 27332192(91.5842%)
+
+Read1 after filtering:
+total reads: 293057
+total bases: 29127792
+Q20 bases: 28550143(98.0168%)
+Q30 bases: 27003662(92.7075%)
+
+Filtering result:
+reads passed filter: 293057
+reads failed due to low quality: 5203
+reads failed due to too many N: 58
+reads failed due to too short: 120
+reads with adapter trimmed: 10456
+bases trimmed due to adapters: 187599
+
+Duplication rate (may be overestimated since this is SE data): 37.0077%
+
+JSON report: /tmp/RNASeqDepth_yn7kvwaj/Lb1_fastp.json
+HTML report: /tmp/RNASeqDepth_yn7kvwaj/Lb1.html
+
+fastp -i depthbench_data/E_coli_Lb1.fastq -o /tmp/RNASeqDepth_yn7kvwaj/Lb1_clean.fastq.gz --thread 2 --length_required 25 --json /tmp/RNASeqDepth_yn7kvwaj/Lb1_fastp.json --html /tmp/RNASeqDepth_yn7kvwaj/Lb1.html 
+fastp v0.23.4, time used: 5 seconds
+
+$ fastp -i depthbench_data/E_coli_Lb1.fastq -o /tmp/RNASeqDepth_yn7kvwaj/Lb1_clean.fastq.gz --thread 2 --length_required 25 --json /tmp/RNASeqDepth_yn7kvwaj/Lb1_fastp.json --html /tmp/RNASeqDepth_yn7kvwaj/Lb1.html
+298438 reads; of these:
+  298438 (100.00%) were unpaired; of these:
+    20792 (6.97%) aligned 0 times
+    267514 (89.64%) aligned exactly 1 time
+    10132 (3.40%) aligned >1 times
+93.03% overall alignment rate
+
+$ bowtie2 --very-sensitive -p 2 -x /tmp/RNASeqDepth_yn7kvwaj/ecoli -U depthbench_data/E_coli_Lb1.fastq -S /tmp/RNASeqDepth_yn7kvwaj/Lb1_raw.sam
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+
+$ samtools sort -@ 2 -o /tmp/RNASeqDepth_yn7kvwaj/Lb1_raw_all.bam /tmp/RNASeqDepth_yn7kvwaj/Lb1_raw.sam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb1_raw_all.bam
+
+$ samtools view -b -F 2308 -q 10 -o /tmp/RNASeqDepth_yn7kvwaj/Lb1_raw.bam /tmp/RNASeqDepth_yn7kvwaj/Lb1_raw_all.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb1_raw.bam
+293057 reads; of these:
+  293057 (100.00%) were unpaired; of these:
+    17645 (6.02%) aligned 0 times
+    265358 (90.55%) aligned exactly 1 time
+    10054 (3.43%) aligned >1 times
+93.98% overall alignment rate
+
+$ bowtie2 --very-sensitive -p 2 -x /tmp/RNASeqDepth_yn7kvwaj/ecoli -U /tmp/RNASeqDepth_yn7kvwaj/Lb1_clean.fastq.gz -S /tmp/RNASeqDepth_yn7kvwaj/Lb1_full.sam
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+
+$ samtools sort -@ 2 -o /tmp/RNASeqDepth_yn7kvwaj/Lb1_full_all.bam /tmp/RNASeqDepth_yn7kvwaj/Lb1_full.sam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb1_full_all.bam
+
+$ samtools view -b -F 2308 -q 10 -o /tmp/RNASeqDepth_yn7kvwaj/Lb1_full.bam /tmp/RNASeqDepth_yn7kvwaj/Lb1_full_all.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb1_full.bam
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Read1 before filtering:
+total reads: 275074
+total bases: 27507400
+Q20 bases: 26621277(96.7786%)
+Q30 bases: 25120620(91.3231%)
+
+Read1 after filtering:
+total reads: 269241
+total bases: 26705878
+Q20 bases: 26150276(97.9196%)
+Q30 bases: 24715173(92.5458%)
+
+Filtering result:
+reads passed filter: 269241
+reads failed due to low quality: 4974
+reads failed due to too many N: 53
+reads failed due to too short: 806
+reads with adapter trimmed: 11893
+bases trimmed due to adapters: 272024
+
+Duplication rate (may be overestimated since this is SE data): 38.5115%
+
+JSON report: /tmp/RNASeqDepth_yn7kvwaj/Lb2_fastp.json
+HTML report: /tmp/RNASeqDepth_yn7kvwaj/Lb2.html
+
+fastp -i depthbench_data/E_coli_Lb2.fastq -o /tmp/RNASeqDepth_yn7kvwaj/Lb2_clean.fastq.gz --thread 2 --length_required 25 --json /tmp/RNASeqDepth_yn7kvwaj/Lb2_fastp.json --html /tmp/RNASeqDepth_yn7kvwaj/Lb2.html 
+fastp v0.23.4, time used: 6 seconds
+
+$ fastp -i depthbench_data/E_coli_Lb2.fastq -o /tmp/RNASeqDepth_yn7kvwaj/Lb2_clean.fastq.gz --thread 2 --length_required 25 --json /tmp/RNASeqDepth_yn7kvwaj/Lb2_fastp.json --html /tmp/RNASeqDepth_yn7kvwaj/Lb2.html
+275074 reads; of these:
+  275074 (100.00%) were unpaired; of these:
+    42550 (15.47%) aligned 0 times
+    225510 (81.98%) aligned exactly 1 time
+    7014 (2.55%) aligned >1 times
+84.53% overall alignment rate
+
+$ bowtie2 --very-sensitive -p 2 -x /tmp/RNASeqDepth_yn7kvwaj/ecoli -U depthbench_data/E_coli_Lb2.fastq -S /tmp/RNASeqDepth_yn7kvwaj/Lb2_raw.sam
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+
+$ samtools sort -@ 2 -o /tmp/RNASeqDepth_yn7kvwaj/Lb2_raw_all.bam /tmp/RNASeqDepth_yn7kvwaj/Lb2_raw.sam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb2_raw_all.bam
+
+$ samtools view -b -F 2308 -q 10 -o /tmp/RNASeqDepth_yn7kvwaj/Lb2_raw.bam /tmp/RNASeqDepth_yn7kvwaj/Lb2_raw_all.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb2_raw.bam
+269241 reads; of these:
+  269241 (100.00%) were unpaired; of these:
+    39220 (14.57%) aligned 0 times
+    223073 (82.85%) aligned exactly 1 time
+    6948 (2.58%) aligned >1 times
+85.43% overall alignment rate
+
+$ bowtie2 --very-sensitive -p 2 -x /tmp/RNASeqDepth_yn7kvwaj/ecoli -U /tmp/RNASeqDepth_yn7kvwaj/Lb2_clean.fastq.gz -S /tmp/RNASeqDepth_yn7kvwaj/Lb2_full.sam
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+
+$ samtools sort -@ 2 -o /tmp/RNASeqDepth_yn7kvwaj/Lb2_full_all.bam /tmp/RNASeqDepth_yn7kvwaj/Lb2_full.sam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb2_full_all.bam
+
+$ samtools view -b -F 2308 -q 10 -o /tmp/RNASeqDepth_yn7kvwaj/Lb2_full.bam /tmp/RNASeqDepth_yn7kvwaj/Lb2_full_all.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb2_full.bam
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Read1 before filtering:
+total reads: 262458
+total bases: 26245800
+Q20 bases: 25461654(97.0123%)
+Q30 bases: 24079549(91.7463%)
+
+Read1 after filtering:
+total reads: 257596
+total bases: 25604824
+Q20 bases: 25109973(98.0674%)
+Q30 bases: 23782307(92.8821%)
+
+Filtering result:
+reads passed filter: 257596
+reads failed due to low quality: 4585
+reads failed due to too many N: 47
+reads failed due to too short: 230
+reads with adapter trimmed: 8670
+bases trimmed due to adapters: 172208
+
+Duplication rate (may be overestimated since this is SE data): 32.8251%
+
+JSON report: /tmp/RNASeqDepth_yn7kvwaj/Lb3_fastp.json
+HTML report: /tmp/RNASeqDepth_yn7kvwaj/Lb3.html
+
+fastp -i depthbench_data/E_coli_Lb3.fastq -o /tmp/RNASeqDepth_yn7kvwaj/Lb3_clean.fastq.gz --thread 2 --length_required 25 --json /tmp/RNASeqDepth_yn7kvwaj/Lb3_fastp.json --html /tmp/RNASeqDepth_yn7kvwaj/Lb3.html 
+fastp v0.23.4, time used: 5 seconds
+
+$ fastp -i depthbench_data/E_coli_Lb3.fastq -o /tmp/RNASeqDepth_yn7kvwaj/Lb3_clean.fastq.gz --thread 2 --length_required 25 --json /tmp/RNASeqDepth_yn7kvwaj/Lb3_fastp.json --html /tmp/RNASeqDepth_yn7kvwaj/Lb3.html
+262458 reads; of these:
+  262458 (100.00%) were unpaired; of these:
+    33456 (12.75%) aligned 0 times
+    220957 (84.19%) aligned exactly 1 time
+    8045 (3.07%) aligned >1 times
+87.25% overall alignment rate
+
+$ bowtie2 --very-sensitive -p 2 -x /tmp/RNASeqDepth_yn7kvwaj/ecoli -U depthbench_data/E_coli_Lb3.fastq -S /tmp/RNASeqDepth_yn7kvwaj/Lb3_raw.sam
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+
+$ samtools sort -@ 2 -o /tmp/RNASeqDepth_yn7kvwaj/Lb3_raw_all.bam /tmp/RNASeqDepth_yn7kvwaj/Lb3_raw.sam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb3_raw_all.bam
+
+$ samtools view -b -F 2308 -q 10 -o /tmp/RNASeqDepth_yn7kvwaj/Lb3_raw.bam /tmp/RNASeqDepth_yn7kvwaj/Lb3_raw_all.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb3_raw.bam
+257596 reads; of these:
+  257596 (100.00%) were unpaired; of these:
+    30588 (11.87%) aligned 0 times
+    219012 (85.02%) aligned exactly 1 time
+    7996 (3.10%) aligned >1 times
+88.13% overall alignment rate
+
+$ bowtie2 --very-sensitive -p 2 -x /tmp/RNASeqDepth_yn7kvwaj/ecoli -U /tmp/RNASeqDepth_yn7kvwaj/Lb3_clean.fastq.gz -S /tmp/RNASeqDepth_yn7kvwaj/Lb3_full.sam
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+
+$ samtools sort -@ 2 -o /tmp/RNASeqDepth_yn7kvwaj/Lb3_full_all.bam /tmp/RNASeqDepth_yn7kvwaj/Lb3_full.sam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb3_full_all.bam
+
+$ samtools view -b -F 2308 -q 10 -o /tmp/RNASeqDepth_yn7kvwaj/Lb3_full.bam /tmp/RNASeqDepth_yn7kvwaj/Lb3_full_all.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb3_full.bam
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Read1 before filtering:
+total reads: 258355
+total bases: 25835500
+Q20 bases: 25056204(96.9836%)
+Q30 bases: 23667849(91.6098%)
+
+Read1 after filtering:
+total reads: 253619
+total bases: 25214191
+Q20 bases: 24719330(98.0374%)
+Q30 bases: 23384150(92.742%)
+
+Filtering result:
+reads passed filter: 253619
+reads failed due to low quality: 4546
+reads failed due to too many N: 56
+reads failed due to too short: 134
+reads with adapter trimmed: 8823
+bases trimmed due to adapters: 157767
+
+Duplication rate (may be overestimated since this is SE data): 30.1422%
+
+JSON report: /tmp/RNASeqDepth_yn7kvwaj/aMG1_fastp.json
+HTML report: /tmp/RNASeqDepth_yn7kvwaj/aMG1.html
+
+fastp -i depthbench_data/E_coli_aMG1.fastq -o /tmp/RNASeqDepth_yn7kvwaj/aMG1_clean.fastq.gz --thread 2 --length_required 25 --json /tmp/RNASeqDepth_yn7kvwaj/aMG1_fastp.json --html /tmp/RNASeqDepth_yn7kvwaj/aMG1.html 
+fastp v0.23.4, time used: 5 seconds
+
+$ fastp -i depthbench_data/E_coli_aMG1.fastq -o /tmp/RNASeqDepth_yn7kvwaj/aMG1_clean.fastq.gz --thread 2 --length_required 25 --json /tmp/RNASeqDepth_yn7kvwaj/aMG1_fastp.json --html /tmp/RNASeqDepth_yn7kvwaj/aMG1.html
+258355 reads; of these:
+  258355 (100.00%) were unpaired; of these:
+    33744 (13.06%) aligned 0 times
+    217419 (84.16%) aligned exactly 1 time
+    7192 (2.78%) aligned >1 times
+86.94% overall alignment rate
+
+$ bowtie2 --very-sensitive -p 2 -x /tmp/RNASeqDepth_yn7kvwaj/ecoli -U depthbench_data/E_coli_aMG1.fastq -S /tmp/RNASeqDepth_yn7kvwaj/aMG1_raw.sam
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+
+$ samtools sort -@ 2 -o /tmp/RNASeqDepth_yn7kvwaj/aMG1_raw_all.bam /tmp/RNASeqDepth_yn7kvwaj/aMG1_raw.sam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG1_raw_all.bam
+
+$ samtools view -b -F 2308 -q 10 -o /tmp/RNASeqDepth_yn7kvwaj/aMG1_raw.bam /tmp/RNASeqDepth_yn7kvwaj/aMG1_raw_all.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG1_raw.bam
+253619 reads; of these:
+  253619 (100.00%) were unpaired; of these:
+    31144 (12.28%) aligned 0 times
+    215350 (84.91%) aligned exactly 1 time
+    7125 (2.81%) aligned >1 times
+87.72% overall alignment rate
+
+$ bowtie2 --very-sensitive -p 2 -x /tmp/RNASeqDepth_yn7kvwaj/ecoli -U /tmp/RNASeqDepth_yn7kvwaj/aMG1_clean.fastq.gz -S /tmp/RNASeqDepth_yn7kvwaj/aMG1_full.sam
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+
+$ samtools sort -@ 2 -o /tmp/RNASeqDepth_yn7kvwaj/aMG1_full_all.bam /tmp/RNASeqDepth_yn7kvwaj/aMG1_full.sam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG1_full_all.bam
+
+$ samtools view -b -F 2308 -q 10 -o /tmp/RNASeqDepth_yn7kvwaj/aMG1_full.bam /tmp/RNASeqDepth_yn7kvwaj/aMG1_full_all.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG1_full.bam
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Read1 before filtering:
+total reads: 242747
+total bases: 24274700
+Q20 bases: 23415740(96.4615%)
+Q30 bases: 22094859(91.0201%)
+
+Read1 after filtering:
+total reads: 235959
+total bases: 23458488
+Q20 bases: 22940548(97.7921%)
+Q30 bases: 21683393(92.433%)
+
+Filtering result:
+reads passed filter: 235959
+reads failed due to low quality: 4437
+reads failed due to too many N: 30
+reads failed due to too short: 2321
+reads with adapter trimmed: 9744
+bases trimmed due to adapters: 295452
+
+Duplication rate (may be overestimated since this is SE data): 38.2987%
+
+JSON report: /tmp/RNASeqDepth_yn7kvwaj/aMG2_fastp.json
+HTML report: /tmp/RNASeqDepth_yn7kvwaj/aMG2.html
+
+fastp -i depthbench_data/E_coli_aMG2.fastq -o /tmp/RNASeqDepth_yn7kvwaj/aMG2_clean.fastq.gz --thread 2 --length_required 25 --json /tmp/RNASeqDepth_yn7kvwaj/aMG2_fastp.json --html /tmp/RNASeqDepth_yn7kvwaj/aMG2.html 
+fastp v0.23.4, time used: 9 seconds
+
+$ fastp -i depthbench_data/E_coli_aMG2.fastq -o /tmp/RNASeqDepth_yn7kvwaj/aMG2_clean.fastq.gz --thread 2 --length_required 25 --json /tmp/RNASeqDepth_yn7kvwaj/aMG2_fastp.json --html /tmp/RNASeqDepth_yn7kvwaj/aMG2.html
+242747 reads; of these:
+  242747 (100.00%) were unpaired; of these:
+    22973 (9.46%) aligned 0 times
+    212112 (87.38%) aligned exactly 1 time
+    7662 (3.16%) aligned >1 times
+90.54% overall alignment rate
+
+$ bowtie2 --very-sensitive -p 2 -x /tmp/RNASeqDepth_yn7kvwaj/ecoli -U depthbench_data/E_coli_aMG2.fastq -S /tmp/RNASeqDepth_yn7kvwaj/aMG2_raw.sam
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+
+$ samtools sort -@ 2 -o /tmp/RNASeqDepth_yn7kvwaj/aMG2_raw_all.bam /tmp/RNASeqDepth_yn7kvwaj/aMG2_raw.sam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG2_raw_all.bam
+
+$ samtools view -b -F 2308 -q 10 -o /tmp/RNASeqDepth_yn7kvwaj/aMG2_raw.bam /tmp/RNASeqDepth_yn7kvwaj/aMG2_raw_all.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG2_raw.bam
+235959 reads; of these:
+  235959 (100.00%) were unpaired; of these:
+    18501 (7.84%) aligned 0 times
+    209860 (88.94%) aligned exactly 1 time
+    7598 (3.22%) aligned >1 times
+92.16% overall alignment rate
+
+$ bowtie2 --very-sensitive -p 2 -x /tmp/RNASeqDepth_yn7kvwaj/ecoli -U /tmp/RNASeqDepth_yn7kvwaj/aMG2_clean.fastq.gz -S /tmp/RNASeqDepth_yn7kvwaj/aMG2_full.sam
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+
+$ samtools sort -@ 2 -o /tmp/RNASeqDepth_yn7kvwaj/aMG2_full_all.bam /tmp/RNASeqDepth_yn7kvwaj/aMG2_full.sam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG2_full_all.bam
+
+$ samtools view -b -F 2308 -q 10 -o /tmp/RNASeqDepth_yn7kvwaj/aMG2_full.bam /tmp/RNASeqDepth_yn7kvwaj/aMG2_full_all.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG2_full.bam
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Read1 before filtering:
+total reads: 277755
+total bases: 27775500
+Q20 bases: 26870764(96.7427%)
+Q30 bases: 25385816(91.3964%)
+
+Read1 after filtering:
+total reads: 271087
+total bases: 26870069
+Q20 bases: 26316265(97.939%)
+Q30 bases: 24903380(92.6807%)
+
+Filtering result:
+reads passed filter: 271087
+reads failed due to low quality: 4889
+reads failed due to too many N: 55
+reads failed due to too short: 1724
+reads with adapter trimmed: 14216
+bases trimmed due to adapters: 365101
+
+Duplication rate (may be overestimated since this is SE data): 38.3122%
+
+JSON report: /tmp/RNASeqDepth_yn7kvwaj/aMG3_fastp.json
+HTML report: /tmp/RNASeqDepth_yn7kvwaj/aMG3.html
+
+fastp -i depthbench_data/E_coli_aMG3.fastq -o /tmp/RNASeqDepth_yn7kvwaj/aMG3_clean.fastq.gz --thread 2 --length_required 25 --json /tmp/RNASeqDepth_yn7kvwaj/aMG3_fastp.json --html /tmp/RNASeqDepth_yn7kvwaj/aMG3.html 
+fastp v0.23.4, time used: 7 seconds
+
+$ fastp -i depthbench_data/E_coli_aMG3.fastq -o /tmp/RNASeqDepth_yn7kvwaj/aMG3_clean.fastq.gz --thread 2 --length_required 25 --json /tmp/RNASeqDepth_yn7kvwaj/aMG3_fastp.json --html /tmp/RNASeqDepth_yn7kvwaj/aMG3.html
+277755 reads; of these:
+  277755 (100.00%) were unpaired; of these:
+    43063 (15.50%) aligned 0 times
+    225760 (81.28%) aligned exactly 1 time
+    8932 (3.22%) aligned >1 times
+84.50% overall alignment rate
+
+$ bowtie2 --very-sensitive -p 2 -x /tmp/RNASeqDepth_yn7kvwaj/ecoli -U depthbench_data/E_coli_aMG3.fastq -S /tmp/RNASeqDepth_yn7kvwaj/aMG3_raw.sam
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+
+$ samtools sort -@ 2 -o /tmp/RNASeqDepth_yn7kvwaj/aMG3_raw_all.bam /tmp/RNASeqDepth_yn7kvwaj/aMG3_raw.sam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG3_raw_all.bam
+
+$ samtools view -b -F 2308 -q 10 -o /tmp/RNASeqDepth_yn7kvwaj/aMG3_raw.bam /tmp/RNASeqDepth_yn7kvwaj/aMG3_raw_all.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG3_raw.bam
+271087 reads; of these:
+  271087 (100.00%) were unpaired; of these:
+    38259 (14.11%) aligned 0 times
+    223949 (82.61%) aligned exactly 1 time
+    8879 (3.28%) aligned >1 times
+85.89% overall alignment rate
+
+$ bowtie2 --very-sensitive -p 2 -x /tmp/RNASeqDepth_yn7kvwaj/ecoli -U /tmp/RNASeqDepth_yn7kvwaj/aMG3_clean.fastq.gz -S /tmp/RNASeqDepth_yn7kvwaj/aMG3_full.sam
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+
+$ samtools sort -@ 2 -o /tmp/RNASeqDepth_yn7kvwaj/aMG3_full_all.bam /tmp/RNASeqDepth_yn7kvwaj/aMG3_full.sam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG3_full_all.bam
+
+$ samtools view -b -F 2308 -q 10 -o /tmp/RNASeqDepth_yn7kvwaj/aMG3_full.bam /tmp/RNASeqDepth_yn7kvwaj/aMG3_full_all.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG3_full.bam
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.0.6
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 6 BAM files                                      ||
+||                                                                            ||
+||                           Lb1_full.bam                                     ||
+||                           Lb2_full.bam                                     ||
+||                           Lb3_full.bam                                     ||
+||                           aMG1_full.bam                                    ||
+||                           aMG2_full.bam                                    ||
+||                           aMG3_full.bam                                    ||
+||                                                                            ||
+||             Output file : strand0.txt                                      ||
+||                 Summary : strand0.txt.summary                              ||
+||              Paired-end : no                                               ||
+||        Count read pairs : no                                               ||
+||              Annotation : Ecoli_k12.gtf (GTF)                              ||
+||      Dir for temp files : /tmp/RNASeqDepth_yn7kvwaj                        ||
+||                                                                            ||
+||                 Threads : 2                                                ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : not counted                                      ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file Ecoli_k12.gtf ...                                     ||
+||    Features : 4257                                                         ||
+||    Meta-features : 4257                                                    ||
+||    Chromosomes/contigs : 1                                                 ||
+||                                                                            ||
+|| Process BAM file Lb1_full.bam...                                           ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 265342                                               ||
+||    Successfully assigned alignments : 235153 (88.6%)                       ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb2_full.bam...                                           ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 223933                                               ||
+||    Successfully assigned alignments : 199612 (89.1%)                       ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb3_full.bam...                                           ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 219061                                               ||
+||    Successfully assigned alignments : 194949 (89.0%)                       ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG1_full.bam...                                          ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 215096                                               ||
+||    Successfully assigned alignments : 192787 (89.6%)                       ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG2_full.bam...                                          ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 210721                                               ||
+||    Successfully assigned alignments : 189284 (89.8%)                       ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG3_full.bam...                                          ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 225386                                               ||
+||    Successfully assigned alignments : 201703 (89.5%)                       ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "/tmp/RNASeqDepth_yn7kvw  ||
+|| aj/strand0.txt.summary"                                                    ||
+||                                                                            ||
+\\============================================================================//
+
+
+$ featureCounts -T 2 -t transcript -g gene_id -s 0 -a depthbench_data/Ecoli_k12.gtf -o /tmp/RNASeqDepth_yn7kvwaj/strand0.txt /tmp/RNASeqDepth_yn7kvwaj/Lb1_full.bam /tmp/RNASeqDepth_yn7kvwaj/Lb2_full.bam /tmp/RNASeqDepth_yn7kvwaj/Lb3_full.bam /tmp/RNASeqDepth_yn7kvwaj/aMG1_full.bam /tmp/RNASeqDepth_yn7kvwaj/aMG2_full.bam /tmp/RNASeqDepth_yn7kvwaj/aMG3_full.bam
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.0.6
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 6 BAM files                                      ||
+||                                                                            ||
+||                           Lb1_full.bam                                     ||
+||                           Lb2_full.bam                                     ||
+||                           Lb3_full.bam                                     ||
+||                           aMG1_full.bam                                    ||
+||                           aMG2_full.bam                                    ||
+||                           aMG3_full.bam                                    ||
+||                                                                            ||
+||             Output file : strand1.txt                                      ||
+||                 Summary : strand1.txt.summary                              ||
+||              Paired-end : no                                               ||
+||        Count read pairs : no                                               ||
+||              Annotation : Ecoli_k12.gtf (GTF)                              ||
+||      Dir for temp files : /tmp/RNASeqDepth_yn7kvwaj                        ||
+||                                                                            ||
+||                 Threads : 2                                                ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : not counted                                      ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file Ecoli_k12.gtf ...                                     ||
+||    Features : 4257                                                         ||
+||    Meta-features : 4257                                                    ||
+||    Chromosomes/contigs : 1                                                 ||
+||                                                                            ||
+|| Process BAM file Lb1_full.bam...                                           ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 265342                                               ||
+||    Successfully assigned alignments : 214422 (80.8%)                       ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb2_full.bam...                                           ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 223933                                               ||
+||    Successfully assigned alignments : 184736 (82.5%)                       ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb3_full.bam...                                           ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 219061                                               ||
+||    Successfully assigned alignments : 168544 (76.9%)                       ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG1_full.bam...                                          ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 215096                                               ||
+||    Successfully assigned alignments : 157972 (73.4%)                       ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG2_full.bam...                                          ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 210721                                               ||
+||    Successfully assigned alignments : 180430 (85.6%)                       ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG3_full.bam...                                          ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 225386                                               ||
+||    Successfully assigned alignments : 196099 (87.0%)                       ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "/tmp/RNASeqDepth_yn7kvw  ||
+|| aj/strand1.txt.summary"                                                    ||
+||                                                                            ||
+\\============================================================================//
+
+
+$ featureCounts -T 2 -t transcript -g gene_id -s 1 -a depthbench_data/Ecoli_k12.gtf -o /tmp/RNASeqDepth_yn7kvwaj/strand1.txt /tmp/RNASeqDepth_yn7kvwaj/Lb1_full.bam /tmp/RNASeqDepth_yn7kvwaj/Lb2_full.bam /tmp/RNASeqDepth_yn7kvwaj/Lb3_full.bam /tmp/RNASeqDepth_yn7kvwaj/aMG1_full.bam /tmp/RNASeqDepth_yn7kvwaj/aMG2_full.bam /tmp/RNASeqDepth_yn7kvwaj/aMG3_full.bam
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.0.6
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 6 BAM files                                      ||
+||                                                                            ||
+||                           Lb1_full.bam                                     ||
+||                           Lb2_full.bam                                     ||
+||                           Lb3_full.bam                                     ||
+||                           aMG1_full.bam                                    ||
+||                           aMG2_full.bam                                    ||
+||                           aMG3_full.bam                                    ||
+||                                                                            ||
+||             Output file : strand2.txt                                      ||
+||                 Summary : strand2.txt.summary                              ||
+||              Paired-end : no                                               ||
+||        Count read pairs : no                                               ||
+||              Annotation : Ecoli_k12.gtf (GTF)                              ||
+||      Dir for temp files : /tmp/RNASeqDepth_yn7kvwaj                        ||
+||                                                                            ||
+||                 Threads : 2                                                ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : not counted                                      ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file Ecoli_k12.gtf ...                                     ||
+||    Features : 4257                                                         ||
+||    Meta-features : 4257                                                    ||
+||    Chromosomes/contigs : 1                                                 ||
+||                                                                            ||
+|| Process BAM file Lb1_full.bam...                                           ||
+||    Strand specific : reversely stranded                                    ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 265342                                               ||
+||    Successfully assigned alignments : 21169 (8.0%)                         ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb2_full.bam...                                           ||
+||    Strand specific : reversely stranded                                    ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 223933                                               ||
+||    Successfully assigned alignments : 15262 (6.8%)                         ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb3_full.bam...                                           ||
+||    Strand specific : reversely stranded                                    ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 219061                                               ||
+||    Successfully assigned alignments : 26705 (12.2%)                        ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG1_full.bam...                                          ||
+||    Strand specific : reversely stranded                                    ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 215096                                               ||
+||    Successfully assigned alignments : 35189 (16.4%)                        ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG2_full.bam...                                          ||
+||    Strand specific : reversely stranded                                    ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 210721                                               ||
+||    Successfully assigned alignments : 9246 (4.4%)                          ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG3_full.bam...                                          ||
+||    Strand specific : reversely stranded                                    ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 225386                                               ||
+||    Successfully assigned alignments : 6046 (2.7%)                          ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "/tmp/RNASeqDepth_yn7kvw  ||
+|| aj/strand2.txt.summary"                                                    ||
+||                                                                            ||
+\\============================================================================//
+
+
+$ featureCounts -T 2 -t transcript -g gene_id -s 2 -a depthbench_data/Ecoli_k12.gtf -o /tmp/RNASeqDepth_yn7kvwaj/strand2.txt /tmp/RNASeqDepth_yn7kvwaj/Lb1_full.bam /tmp/RNASeqDepth_yn7kvwaj/Lb2_full.bam /tmp/RNASeqDepth_yn7kvwaj/Lb3_full.bam /tmp/RNASeqDepth_yn7kvwaj/aMG1_full.bam /tmp/RNASeqDepth_yn7kvwaj/aMG2_full.bam /tmp/RNASeqDepth_yn7kvwaj/aMG3_full.bam
+
+$ samtools view -b -s 17.25 -o /tmp/RNASeqDepth_yn7kvwaj/Lb1_p25_s17.bam /tmp/RNASeqDepth_yn7kvwaj/Lb1_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb1_p25_s17.bam
+
+$ samtools view -b -s 18.25 -o /tmp/RNASeqDepth_yn7kvwaj/Lb2_p25_s17.bam /tmp/RNASeqDepth_yn7kvwaj/Lb2_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb2_p25_s17.bam
+
+$ samtools view -b -s 19.25 -o /tmp/RNASeqDepth_yn7kvwaj/Lb3_p25_s17.bam /tmp/RNASeqDepth_yn7kvwaj/Lb3_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb3_p25_s17.bam
+
+$ samtools view -b -s 20.25 -o /tmp/RNASeqDepth_yn7kvwaj/aMG1_p25_s17.bam /tmp/RNASeqDepth_yn7kvwaj/aMG1_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG1_p25_s17.bam
+
+$ samtools view -b -s 21.25 -o /tmp/RNASeqDepth_yn7kvwaj/aMG2_p25_s17.bam /tmp/RNASeqDepth_yn7kvwaj/aMG2_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG2_p25_s17.bam
+
+$ samtools view -b -s 22.25 -o /tmp/RNASeqDepth_yn7kvwaj/aMG3_p25_s17.bam /tmp/RNASeqDepth_yn7kvwaj/aMG3_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG3_p25_s17.bam
+
+$ samtools view -b -s 29.25 -o /tmp/RNASeqDepth_yn7kvwaj/Lb1_p25_s29.bam /tmp/RNASeqDepth_yn7kvwaj/Lb1_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb1_p25_s29.bam
+
+$ samtools view -b -s 30.25 -o /tmp/RNASeqDepth_yn7kvwaj/Lb2_p25_s29.bam /tmp/RNASeqDepth_yn7kvwaj/Lb2_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb2_p25_s29.bam
+
+$ samtools view -b -s 31.25 -o /tmp/RNASeqDepth_yn7kvwaj/Lb3_p25_s29.bam /tmp/RNASeqDepth_yn7kvwaj/Lb3_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb3_p25_s29.bam
+
+$ samtools view -b -s 32.25 -o /tmp/RNASeqDepth_yn7kvwaj/aMG1_p25_s29.bam /tmp/RNASeqDepth_yn7kvwaj/aMG1_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG1_p25_s29.bam
+
+$ samtools view -b -s 33.25 -o /tmp/RNASeqDepth_yn7kvwaj/aMG2_p25_s29.bam /tmp/RNASeqDepth_yn7kvwaj/aMG2_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG2_p25_s29.bam
+
+$ samtools view -b -s 34.25 -o /tmp/RNASeqDepth_yn7kvwaj/aMG3_p25_s29.bam /tmp/RNASeqDepth_yn7kvwaj/aMG3_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG3_p25_s29.bam
+
+$ samtools view -b -s 43.25 -o /tmp/RNASeqDepth_yn7kvwaj/Lb1_p25_s43.bam /tmp/RNASeqDepth_yn7kvwaj/Lb1_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb1_p25_s43.bam
+
+$ samtools view -b -s 44.25 -o /tmp/RNASeqDepth_yn7kvwaj/Lb2_p25_s43.bam /tmp/RNASeqDepth_yn7kvwaj/Lb2_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb2_p25_s43.bam
+
+$ samtools view -b -s 45.25 -o /tmp/RNASeqDepth_yn7kvwaj/Lb3_p25_s43.bam /tmp/RNASeqDepth_yn7kvwaj/Lb3_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb3_p25_s43.bam
+
+$ samtools view -b -s 46.25 -o /tmp/RNASeqDepth_yn7kvwaj/aMG1_p25_s43.bam /tmp/RNASeqDepth_yn7kvwaj/aMG1_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG1_p25_s43.bam
+
+$ samtools view -b -s 47.25 -o /tmp/RNASeqDepth_yn7kvwaj/aMG2_p25_s43.bam /tmp/RNASeqDepth_yn7kvwaj/aMG2_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG2_p25_s43.bam
+
+$ samtools view -b -s 48.25 -o /tmp/RNASeqDepth_yn7kvwaj/aMG3_p25_s43.bam /tmp/RNASeqDepth_yn7kvwaj/aMG3_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG3_p25_s43.bam
+
+$ samtools view -b -s 17.50 -o /tmp/RNASeqDepth_yn7kvwaj/Lb1_p50_s17.bam /tmp/RNASeqDepth_yn7kvwaj/Lb1_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb1_p50_s17.bam
+
+$ samtools view -b -s 18.50 -o /tmp/RNASeqDepth_yn7kvwaj/Lb2_p50_s17.bam /tmp/RNASeqDepth_yn7kvwaj/Lb2_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb2_p50_s17.bam
+
+$ samtools view -b -s 19.50 -o /tmp/RNASeqDepth_yn7kvwaj/Lb3_p50_s17.bam /tmp/RNASeqDepth_yn7kvwaj/Lb3_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb3_p50_s17.bam
+
+$ samtools view -b -s 20.50 -o /tmp/RNASeqDepth_yn7kvwaj/aMG1_p50_s17.bam /tmp/RNASeqDepth_yn7kvwaj/aMG1_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG1_p50_s17.bam
+
+$ samtools view -b -s 21.50 -o /tmp/RNASeqDepth_yn7kvwaj/aMG2_p50_s17.bam /tmp/RNASeqDepth_yn7kvwaj/aMG2_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG2_p50_s17.bam
+
+$ samtools view -b -s 22.50 -o /tmp/RNASeqDepth_yn7kvwaj/aMG3_p50_s17.bam /tmp/RNASeqDepth_yn7kvwaj/aMG3_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG3_p50_s17.bam
+
+$ samtools view -b -s 29.50 -o /tmp/RNASeqDepth_yn7kvwaj/Lb1_p50_s29.bam /tmp/RNASeqDepth_yn7kvwaj/Lb1_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb1_p50_s29.bam
+
+$ samtools view -b -s 30.50 -o /tmp/RNASeqDepth_yn7kvwaj/Lb2_p50_s29.bam /tmp/RNASeqDepth_yn7kvwaj/Lb2_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb2_p50_s29.bam
+
+$ samtools view -b -s 31.50 -o /tmp/RNASeqDepth_yn7kvwaj/Lb3_p50_s29.bam /tmp/RNASeqDepth_yn7kvwaj/Lb3_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb3_p50_s29.bam
+
+$ samtools view -b -s 32.50 -o /tmp/RNASeqDepth_yn7kvwaj/aMG1_p50_s29.bam /tmp/RNASeqDepth_yn7kvwaj/aMG1_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG1_p50_s29.bam
+
+$ samtools view -b -s 33.50 -o /tmp/RNASeqDepth_yn7kvwaj/aMG2_p50_s29.bam /tmp/RNASeqDepth_yn7kvwaj/aMG2_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG2_p50_s29.bam
+
+$ samtools view -b -s 34.50 -o /tmp/RNASeqDepth_yn7kvwaj/aMG3_p50_s29.bam /tmp/RNASeqDepth_yn7kvwaj/aMG3_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG3_p50_s29.bam
+
+$ samtools view -b -s 43.50 -o /tmp/RNASeqDepth_yn7kvwaj/Lb1_p50_s43.bam /tmp/RNASeqDepth_yn7kvwaj/Lb1_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb1_p50_s43.bam
+
+$ samtools view -b -s 44.50 -o /tmp/RNASeqDepth_yn7kvwaj/Lb2_p50_s43.bam /tmp/RNASeqDepth_yn7kvwaj/Lb2_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb2_p50_s43.bam
+
+$ samtools view -b -s 45.50 -o /tmp/RNASeqDepth_yn7kvwaj/Lb3_p50_s43.bam /tmp/RNASeqDepth_yn7kvwaj/Lb3_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/Lb3_p50_s43.bam
+
+$ samtools view -b -s 46.50 -o /tmp/RNASeqDepth_yn7kvwaj/aMG1_p50_s43.bam /tmp/RNASeqDepth_yn7kvwaj/aMG1_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG1_p50_s43.bam
+
+$ samtools view -b -s 47.50 -o /tmp/RNASeqDepth_yn7kvwaj/aMG2_p50_s43.bam /tmp/RNASeqDepth_yn7kvwaj/aMG2_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG2_p50_s43.bam
+
+$ samtools view -b -s 48.50 -o /tmp/RNASeqDepth_yn7kvwaj/aMG3_p50_s43.bam /tmp/RNASeqDepth_yn7kvwaj/aMG3_full.bam
+
+$ samtools quickcheck /tmp/RNASeqDepth_yn7kvwaj/aMG3_p50_s43.bam
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.0.6
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 48 BAM files                                     ||
+||                                                                            ||
+||                           Lb1_raw.bam                                      ||
+||                           Lb2_raw.bam                                      ||
+||                           Lb3_raw.bam                                      ||
+||                           aMG1_raw.bam                                     ||
+||                           aMG2_raw.bam                                     ||
+||                           aMG3_raw.bam                                     ||
+||                           Lb1_full.bam                                     ||
+||                           Lb2_full.bam                                     ||
+||                           Lb3_full.bam                                     ||
+||                           aMG1_full.bam                                    ||
+||                           aMG2_full.bam                                    ||
+||                           aMG3_full.bam                                    ||
+||                           Lb1_p25_s17.bam                                  ||
+||                           Lb2_p25_s17.bam                                  ||
+||                           Lb3_p25_s17.bam                                  ||
+||                           aMG1_p25_s17.bam                                 ||
+||                           aMG2_p25_s17.bam                                 ||
+||                           aMG3_p25_s17.bam                                 ||
+||                           Lb1_p25_s29.bam                                  ||
+||                           Lb2_p25_s29.bam                                  ||
+||                           Lb3_p25_s29.bam                                  ||
+||                           aMG1_p25_s29.bam                                 ||
+||                           aMG2_p25_s29.bam                                 ||
+||                           aMG3_p25_s29.bam                                 ||
+||                           Lb1_p25_s43.bam                                  ||
+||                           Lb2_p25_s43.bam                                  ||
+||                           Lb3_p25_s43.bam                                  ||
+||                           aMG1_p25_s43.bam                                 ||
+||                           aMG2_p25_s43.bam                                 ||
+||                           aMG3_p25_s43.bam                                 ||
+||                           Lb1_p50_s17.bam                                  ||
+||                           Lb2_p50_s17.bam                                  ||
+||                           Lb3_p50_s17.bam                                  ||
+||                           aMG1_p50_s17.bam                                 ||
+||                           aMG2_p50_s17.bam                                 ||
+||                           aMG3_p50_s17.bam                                 ||
+||                           Lb1_p50_s29.bam                                  ||
+||                           Lb2_p50_s29.bam                                  ||
+||                           Lb3_p50_s29.bam                                  ||
+||                           aMG1_p50_s29.bam                                 ||
+||                           aMG2_p50_s29.bam                                 ||
+||                           aMG3_p50_s29.bam                                 ||
+||                           Lb1_p50_s43.bam                                  ||
+||                           Lb2_p50_s43.bam                                  ||
+||                           Lb3_p50_s43.bam                                  ||
+||                           aMG1_p50_s43.bam                                 ||
+||                           aMG2_p50_s43.bam                                 ||
+||                           aMG3_p50_s43.bam                                 ||
+||                                                                            ||
+||             Output file : combined.txt                                     ||
+||                 Summary : combined.txt.summary                             ||
+||              Paired-end : no                                               ||
+||        Count read pairs : no                                               ||
+||              Annotation : Ecoli_k12.gtf (GTF)                              ||
+||      Dir for temp files : /tmp/RNASeqDepth_yn7kvwaj                        ||
+||                                                                            ||
+||                 Threads : 2                                                ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : not counted                                      ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file Ecoli_k12.gtf ...                                     ||
+||    Features : 4257                                                         ||
+||    Meta-features : 4257                                                    ||
+||    Chromosomes/contigs : 1                                                 ||
+||                                                                            ||
+|| Process BAM file Lb1_raw.bam...                                            ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 264077                                               ||
+||    Successfully assigned alignments : 214227 (81.1%)                       ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb2_raw.bam...                                            ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 224064                                               ||
+||    Successfully assigned alignments : 185433 (82.8%)                       ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb3_raw.bam...                                            ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 218530                                               ||
+||    Successfully assigned alignments : 169078 (77.4%)                       ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG1_raw.bam...                                           ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 214626                                               ||
+||    Successfully assigned alignments : 158554 (73.9%)                       ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG2_raw.bam...                                           ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 210900                                               ||
+||    Successfully assigned alignments : 181035 (85.8%)                       ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG3_raw.bam...                                           ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 224200                                               ||
+||    Successfully assigned alignments : 195467 (87.2%)                       ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb1_full.bam...                                           ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 265342                                               ||
+||    Successfully assigned alignments : 214422 (80.8%)                       ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb2_full.bam...                                           ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 223933                                               ||
+||    Successfully assigned alignments : 184736 (82.5%)                       ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb3_full.bam...                                           ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 219061                                               ||
+||    Successfully assigned alignments : 168544 (76.9%)                       ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG1_full.bam...                                          ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 215096                                               ||
+||    Successfully assigned alignments : 157972 (73.4%)                       ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG2_full.bam...                                          ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 210721                                               ||
+||    Successfully assigned alignments : 180430 (85.6%)                       ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG3_full.bam...                                          ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 225386                                               ||
+||    Successfully assigned alignments : 196099 (87.0%)                       ||
+||    Running time : 0.01 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb1_p25_s17.bam...                                        ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 66342                                                ||
+||    Successfully assigned alignments : 53745 (81.0%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb2_p25_s17.bam...                                        ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 55810                                                ||
+||    Successfully assigned alignments : 46083 (82.6%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb3_p25_s17.bam...                                        ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 54967                                                ||
+||    Successfully assigned alignments : 42217 (76.8%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG1_p25_s17.bam...                                       ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 53922                                                ||
+||    Successfully assigned alignments : 39535 (73.3%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG2_p25_s17.bam...                                       ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 52942                                                ||
+||    Successfully assigned alignments : 45408 (85.8%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG3_p25_s17.bam...                                       ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 56264                                                ||
+||    Successfully assigned alignments : 48918 (86.9%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb1_p25_s29.bam...                                        ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 66386                                                ||
+||    Successfully assigned alignments : 53551 (80.7%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb2_p25_s29.bam...                                        ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 56106                                                ||
+||    Successfully assigned alignments : 46381 (82.7%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb3_p25_s29.bam...                                        ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 54902                                                ||
+||    Successfully assigned alignments : 42235 (76.9%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG1_p25_s29.bam...                                       ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 53596                                                ||
+||    Successfully assigned alignments : 39430 (73.6%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG2_p25_s29.bam...                                       ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 52399                                                ||
+||    Successfully assigned alignments : 44897 (85.7%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG3_p25_s29.bam...                                       ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 56737                                                ||
+||    Successfully assigned alignments : 49415 (87.1%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb1_p25_s43.bam...                                        ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 66441                                                ||
+||    Successfully assigned alignments : 53750 (80.9%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb2_p25_s43.bam...                                        ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 56467                                                ||
+||    Successfully assigned alignments : 46625 (82.6%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb3_p25_s43.bam...                                        ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 54537                                                ||
+||    Successfully assigned alignments : 41857 (76.7%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG1_p25_s43.bam...                                       ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 53495                                                ||
+||    Successfully assigned alignments : 39122 (73.1%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG2_p25_s43.bam...                                       ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 52575                                                ||
+||    Successfully assigned alignments : 44939 (85.5%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG3_p25_s43.bam...                                       ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 56717                                                ||
+||    Successfully assigned alignments : 49375 (87.1%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb1_p50_s17.bam...                                        ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 132990                                               ||
+||    Successfully assigned alignments : 107583 (80.9%)                       ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb2_p50_s17.bam...                                        ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 111861                                               ||
+||    Successfully assigned alignments : 92304 (82.5%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb3_p50_s17.bam...                                        ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 109415                                               ||
+||    Successfully assigned alignments : 84037 (76.8%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG1_p50_s17.bam...                                       ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 107830                                               ||
+||    Successfully assigned alignments : 79170 (73.4%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG2_p50_s17.bam...                                       ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 105763                                               ||
+||    Successfully assigned alignments : 90620 (85.7%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG3_p50_s17.bam...                                       ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 112869                                               ||
+||    Successfully assigned alignments : 98237 (87.0%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb1_p50_s29.bam...                                        ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 132594                                               ||
+||    Successfully assigned alignments : 107098 (80.8%)                       ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb2_p50_s29.bam...                                        ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 112230                                               ||
+||    Successfully assigned alignments : 92612 (82.5%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb3_p50_s29.bam...                                        ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 109509                                               ||
+||    Successfully assigned alignments : 84271 (77.0%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG1_p50_s29.bam...                                       ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 107330                                               ||
+||    Successfully assigned alignments : 78933 (73.5%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG2_p50_s29.bam...                                       ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 104910                                               ||
+||    Successfully assigned alignments : 89997 (85.8%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG3_p50_s29.bam...                                       ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 113282                                               ||
+||    Successfully assigned alignments : 98436 (86.9%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb1_p50_s43.bam...                                        ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 132626                                               ||
+||    Successfully assigned alignments : 107129 (80.8%)                       ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb2_p50_s43.bam...                                        ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 112362                                               ||
+||    Successfully assigned alignments : 92751 (82.5%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Lb3_p50_s43.bam...                                        ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 108937                                               ||
+||    Successfully assigned alignments : 83509 (76.7%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG1_p50_s43.bam...                                       ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 107351                                               ||
+||    Successfully assigned alignments : 78669 (73.3%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG2_p50_s43.bam...                                       ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 105288                                               ||
+||    Successfully assigned alignments : 90040 (85.5%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process BAM file aMG3_p50_s43.bam...                                       ||
+||    Strand specific : stranded                                              ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 113116                                               ||
+||    Successfully assigned alignments : 98507 (87.1%)                        ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "/tmp/RNASeqDepth_yn7kvw  ||
+|| aj/combined.txt.summary"                                                   ||
+||                                                                            ||
+\\============================================================================//
+
+
+$ featureCounts -T 2 -t transcript -g gene_id -s 1 -a depthbench_data/Ecoli_k12.gtf -o /tmp/RNASeqDepth_yn7kvwaj/combined.txt /tmp/RNASeqDepth_yn7kvwaj/Lb1_raw.bam /tmp/RNASeqDepth_yn7kvwaj/Lb2_raw.bam /tmp/RNASeqDepth_yn7kvwaj/Lb3_raw.bam /tmp/RNASeqDepth_yn7kvwaj/aMG1_raw.bam /tmp/RNASeqDepth_yn7kvwaj/aMG2_raw.bam /tmp/RNASeqDepth_yn7kvwaj/aMG3_raw.bam /tmp/RNASeqDepth_yn7kvwaj/Lb1_full.bam /tmp/RNASeqDepth_yn7kvwaj/Lb2_full.bam /tmp/RNASeqDepth_yn7kvwaj/Lb3_full.bam /tmp/RNASeqDepth_yn7kvwaj/aMG1_full.bam /tmp/RNASeqDepth_yn7kvwaj/aMG2_full.bam /tmp/RNASeqDepth_yn7kvwaj/aMG3_full.bam /tmp/RNASeqDepth_yn7kvwaj/Lb1_p25_s17.bam /tmp/RNASeqDepth_yn7kvwaj/Lb2_p25_s17.bam /tmp/RNASeqDepth_yn7kvwaj/Lb3_p25_s17.bam /tmp/RNASeqDepth_yn7kvwaj/aMG1_p25_s17.bam /tmp/RNASeqDepth_yn7kvwaj/aMG2_p25_s17.bam /tmp/RNASeqDepth_yn7kvwaj/aMG3_p25_s17.bam /tmp/RNASeqDepth_yn7kvwaj/Lb1_p25_s29.bam /tmp/RNASeqDepth_yn7kvwaj/Lb2_p25_s29.bam /tmp/RNASeqDepth_yn7kvwaj/Lb3_p25_s29.bam /tmp/RNASeqDepth_yn7kvwaj/aMG1_p25_s29.bam /tmp/RNASeqDepth_yn7kvwaj/aMG2_p25_s29.bam /tmp/RNASeqDepth_yn7kvwaj/aMG3_p25_s29.bam /tmp/RNASeqDepth_yn7kvwaj/Lb1_p25_s43.bam /tmp/RNASeqDepth_yn7kvwaj/Lb2_p25_s43.bam /tmp/RNASeqDepth_yn7kvwaj/Lb3_p25_s43.bam /tmp/RNASeqDepth_yn7kvwaj/aMG1_p25_s43.bam /tmp/RNASeqDepth_yn7kvwaj/aMG2_p25_s43.bam /tmp/RNASeqDepth_yn7kvwaj/aMG3_p25_s43.bam /tmp/RNASeqDepth_yn7kvwaj/Lb1_p50_s17.bam /tmp/RNASeqDepth_yn7kvwaj/Lb2_p50_s17.bam /tmp/RNASeqDepth_yn7kvwaj/Lb3_p50_s17.bam /tmp/RNASeqDepth_yn7kvwaj/aMG1_p50_s17.bam /tmp/RNASeqDepth_yn7kvwaj/aMG2_p50_s17.bam /tmp/RNASeqDepth_yn7kvwaj/aMG3_p50_s17.bam /tmp/RNASeqDepth_yn7kvwaj/Lb1_p50_s29.bam /tmp/RNASeqDepth_yn7kvwaj/Lb2_p50_s29.bam /tmp/RNASeqDepth_yn7kvwaj/Lb3_p50_s29.bam /tmp/RNASeqDepth_yn7kvwaj/aMG1_p50_s29.bam /tmp/RNASeqDepth_yn7kvwaj/aMG2_p50_s29.bam /tmp/RNASeqDepth_yn7kvwaj/aMG3_p50_s29.bam /tmp/RNASeqDepth_yn7kvwaj/Lb1_p50_s43.bam /tmp/RNASeqDepth_yn7kvwaj/Lb2_p50_s43.bam /tmp/RNASeqDepth_yn7kvwaj/Lb3_p50_s43.bam /tmp/RNASeqDepth_yn7kvwaj/aMG1_p50_s43.bam /tmp/RNASeqDepth_yn7kvwaj/aMG2_p50_s43.bam /tmp/RNASeqDepth_yn7kvwaj/aMG3_p50_s43.bam
+calcNormFactors has been renamed to normLibSizes
+calcNormFactors has been renamed to normLibSizes
+calcNormFactors has been renamed to normLibSizes
+calcNormFactors has been renamed to normLibSizes
+calcNormFactors has been renamed to normLibSizes
+calcNormFactors has been renamed to normLibSizes
+calcNormFactors has been renamed to normLibSizes
+
+$ Rscript /tmp/RNASeqDepth_yn7kvwaj/edgeR.R /tmp/RNASeqDepth_yn7kvwaj/RNASeqDepthBench_outputs/results/model_gene_counts.csv /tmp/RNASeqDepth_yn7kvwaj/RNASeqDepthBench_outputs/results/sample_manifest.csv /tmp/RNASeqDepth_yn7kvwaj/RNASeqDepthBench_outputs/results

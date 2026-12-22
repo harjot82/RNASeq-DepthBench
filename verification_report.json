@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "files_verified": 27,
+  "gene_count_rows": 4257,
+  "count_libraries": 48,
+  "depth_comparisons": 42,
+  "DE_scenarios": 7,
+  "DE_genes": 1540,
+  "scope": "Exported-output consistency and recomputation only; no independent FASTQ alignment, BAM or edgeR refit."
+}

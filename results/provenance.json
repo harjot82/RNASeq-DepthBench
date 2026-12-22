@@ -1,0 +1,45 @@
+{
+  "status": "COMPLETE",
+  "dataset": "10.5281/zenodo.1311269",
+  "inputs": {
+    "E_coli_aMG1.fastq": "345a945cddc0edf1da9921619f6d0da8",
+    "E_coli_aMG2.fastq": "af23576f9508e3e3f42c560f16156d57",
+    "E_coli_aMG3.fastq": "98449e1f75487de5726dee83bb0ce3f5",
+    "E_coli_Lb1.fastq": "bc9d8c3d54c6ff5ea6716362e4500e77",
+    "E_coli_Lb2.fastq": "0e850d599721c4172a37b3e6993fec25",
+    "E_coli_Lb3.fastq": "b9e75898be48118976e350fee8ef2af5",
+    "Ecoli_k12.fasta": "210e53add5e941de4c406616560c5714",
+    "Ecoli_k12.gtf": "04b2034193a25865088dd38ae0781e09"
+  },
+  "annotation": {
+    "contigs": [
+      "Chromosome"
+    ],
+    "feature_types": {
+      "gene": 4257,
+      "transcript": 4257,
+      "exon": 4258,
+      "CDS": 4052,
+      "start_codon": 4051,
+      "stop_codon": 4051
+    },
+    "annotated_genes": 4257
+  },
+  "strand_mode": 1,
+  "versions": {
+    "bowtie2": "/usr/bin/bowtie2-align-s version 2.5.2",
+    "samtools": "samtools 1.19.2",
+    "fastp": "fastp 0.23.4",
+    "featureCounts": "featureCounts v2.0.6"
+  },
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "fractions": [
+    0.25,
+    0.5
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ]
+}
